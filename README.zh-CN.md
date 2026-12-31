@@ -2,7 +2,7 @@
 
 # Amazon 游戏商品数据的探索与挖掘
 
-[![CI](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml)
+[![CI](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 基于 Amazon Review Data (2018) 的 Video_Games 品类，融合两类异构数据：

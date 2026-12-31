@@ -2,7 +2,7 @@
 
 # Amazon Video Games Data Mining
 
-[![CI](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml)
+[![CI](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 An end-to-end data mining project on the Amazon Review Data (2018) Video Games subset. It joins two heterogeneous sources, builds a reproducible pipeline, and covers data governance, association rules, review classification, product clustering, model interpretation, and an interactive dashboard.
@@ -221,7 +221,7 @@ Public entry points:
 - **Static interactive version (no server, recommended stable entry)**: [open static dashboard](https://raw.githack.com/blossom-rt/amazon-games-mining/main/results/dashboard.html). The page has overview, clusters, time, and network tabs; query parameters such as `?tab=overview`, `?tab=clusters`, `?tab=time`, `?tab=network` open a tab directly. The sidebar cluster multiselect and review-year slider are the two linked filters.
 - **Streamlit public demo (free public app)**: [open Streamlit app](https://amazon-games-mining-dashboard.streamlit.app/). It runs on Streamlit Community Cloud from `main`, entry `src/dashboard_app.py`.
 
-The free public Streamlit app sleeps after about 12 hours without visits. When “This app has gone to sleep due to inactivity” appears, click “Yes, get this app back up!”; data and code are not lost. See [dashboard_guide](docs/dashboard_guide.md) for screenshots and deployment notes; prefer the static version when a wake-up-free entry is needed.
+The free public Streamlit app sleeps after about 12 hours without visits. When “This app has gone to sleep due to inactivity” appears, click “Yes, get this app back up!”; data and code are not lost. See [dashboard_guide](docs/en/dashboard_guide.md) for screenshots and deployment notes; prefer the static version when a wake-up-free entry is needed.
 
 ## Repository Layout
 
