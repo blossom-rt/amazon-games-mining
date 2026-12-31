@@ -2,7 +2,7 @@
 
 # Amazon Video Games Data Mining
 
-[![CI](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml)
+[![CI](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/blossom-rt/amazon-games-mining/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 An end-to-end data mining project on the Amazon Review Data (2018) Video Games subset. It joins two heterogeneous sources, builds a reproducible pipeline, and covers data governance, association rules, review classification, product clustering, model interpretation, and an interactive dashboard.
@@ -95,6 +95,10 @@ Checksums, official fields, and citation format are in [data_source](docs/en/dat
 - BGE-small on all 1,456,092 reviews, 10-fold, 300 characters, RTX 4060: macro F1 **0.8658** vs hashing TF-IDF **0.8197**; paired difference 0.0461, 95% CI [0.0419, 0.0506], `p=0.001953`; embedding 1,052 s, total 2,580 s. The 60k sample gives 0.8243 vs 0.7540, same direction.
 - Scope note: the main classifier uses 3,000-character hashing TF-IDF and scores 0.8635; full BGE is only 0.0023 higher and costs much more, so it is a supplement for short-text/semantic cases, not a replacement.
 - Negation-scope features raise macro F1 from 0.8689 to 0.8785; the negation error rate drops from 15.95% to 14.39%, and contrast errors from 17.64% to 16.35%.
+
+| BGE-small vs. Hashed TF-IDF (1.456M reviews, ≤300 chars) | Per-Sample SHAP Error-Analysis Attribution |
+| :---: | :---: |
+| ![BGE-small vs. Hashed TF-IDF](results/figures/fig38_embedding_compare.png) | ![SHAP Feature Attribution](results/figures/fig34_classify_shap.png) |
 
 ### Product clustering
 
@@ -201,6 +205,8 @@ Two sidebar filters:
 - **Operational cluster**: links the overview KPI and cluster view.
 - **Review year**: links the time KPI and time curve.
 
+![Interactive Dashboard Overview](docs/assets/dashboard_overview.png)
+
 Launch:
 
 ```bash
@@ -215,7 +221,7 @@ Public entry points:
 - **Static interactive version (no server, recommended stable entry)**: [open static dashboard](https://raw.githack.com/blossom-rt/amazon-games-mining/main/results/dashboard.html). The page has overview, clusters, time, and network tabs; query parameters such as `?tab=overview`, `?tab=clusters`, `?tab=time`, `?tab=network` open a tab directly. The sidebar cluster multiselect and review-year slider are the two linked filters.
 - **Streamlit public demo (free public app)**: [open Streamlit app](https://amazon-games-mining-dashboard.streamlit.app/). It runs on Streamlit Community Cloud from `main`, entry `src/dashboard_app.py`.
 
-The free public Streamlit app sleeps after about 12 hours without visits. When “This app has gone to sleep due to inactivity” appears, click “Yes, get this app back up!”; data and code are not lost. See [dashboard_guide](docs/dashboard_guide.md) for screenshots and deployment notes; prefer the static version when a wake-up-free entry is needed.
+The free public Streamlit app sleeps after about 12 hours without visits. When “This app has gone to sleep due to inactivity” appears, click “Yes, get this app back up!”; data and code are not lost. See [dashboard_guide](docs/en/dashboard_guide.md) for screenshots and deployment notes; prefer the static version when a wake-up-free entry is needed.
 
 ## Repository Layout
 
