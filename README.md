@@ -96,6 +96,10 @@ Checksums, official fields, and citation format are in [data_source](docs/en/dat
 - Scope note: the main classifier uses 3,000-character hashing TF-IDF and scores 0.8635; full BGE is only 0.0023 higher and costs much more, so it is a supplement for short-text/semantic cases, not a replacement.
 - Negation-scope features raise macro F1 from 0.8689 to 0.8785; the negation error rate drops from 15.95% to 14.39%, and contrast errors from 17.64% to 16.35%.
 
+| BGE-small vs. Hashed TF-IDF (1.456M reviews, ≤300 chars) | Per-Sample SHAP Error-Analysis Attribution |
+| :---: | :---: |
+| ![BGE-small vs. Hashed TF-IDF](results/figures/fig38_embedding_compare.png) | ![SHAP Feature Attribution](results/figures/fig34_classify_shap.png) |
+
 ### Product clustering
 
 40,259 game products, 13 clustering features, `k=4`:
@@ -200,6 +204,8 @@ Two sidebar filters:
 
 - **Operational cluster**: links the overview KPI and cluster view.
 - **Review year**: links the time KPI and time curve.
+
+![Interactive Dashboard Overview](docs/assets/dashboard_overview.png)
 
 Launch:
 
